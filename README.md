@@ -2,6 +2,20 @@
 
 Token HP shows what is left of your code agents' plan limits: a ticker rolling through the accounts along RollRook's footbar, and a panel in the dock with each limit's gauge, share left and countdown to its reset. It ships built into RollRook as `rollrook.token-hp`, and is open source as an example of a plugin that reads the `agents.read` data and spans two views.
 
+![The Token HP panel in the dock: each code agent account with its limits, the share left and the countdown to each reset](screenshots/panel-light.png)
+
+## Views
+
+The footbar ticker rolls through the accounts, one at a time, with each limit's gauge, share left and time to its reset; clicking it opens the panel in the dock.
+
+![The Token HP ticker along the footbar, in the light theme](screenshots/footbar-light.png)
+
+![The Token HP ticker along the footbar, in the dark theme](screenshots/footbar-dark.png)
+
+The panel lists every account at once, says whether its readings are live, and marks a limit that has run out.
+
+![The Token HP panel in the dark theme](screenshots/panel-dark.png)
+
 ## Usage
 
     npm install
