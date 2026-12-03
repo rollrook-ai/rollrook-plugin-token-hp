@@ -1,5 +1,5 @@
-import { SegmentDisplay, assets } from "@rollrook/sdk";
-import type { AgentHarness } from "@rollrook/sdk";
+import { SegmentDisplay, assets } from "@rollrook-ai/sdk";
+import type { AgentHarness } from "@rollrook-ai/sdk";
 import { TokenHp } from "./token-hp.js";
 import type { LimitReading } from "./token-hp.js";
 

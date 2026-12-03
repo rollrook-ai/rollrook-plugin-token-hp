@@ -9,4 +9,4 @@ Token HP shows what is left of your code agents' plan limits: a ticker rolling t
     npm run build      # dist/, the plugin folder RollRook loads
     npm run pack       # rollrook.token-hp-1.0.0.rrplugin
 
-It depends on [@rollrook/sdk](https://github.com/rollrook-ai/rollrook-sdk) and its command line through `file:../rollrook-sdk/...`, so a checkout of the SDK must sit beside this one; once the SDK is published to npm, these become ordinary version ranges. The refresh and play icons are [Lucide](https://lucide.dev)'s (ISC).
+It depends on [@rollrook-ai/sdk](https://github.com/rollrook-ai/rollrook-sdk) and its command line through `file:../rollrook-sdk/...`, so a checkout of the SDK must sit beside this one; once the SDK is published to npm, these become ordinary version ranges. The refresh and play icons are [Lucide](https://lucide.dev)'s (ISC).

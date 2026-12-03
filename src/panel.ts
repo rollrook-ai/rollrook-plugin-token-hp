@@ -1,14 +1,14 @@
-import "@rollrook/sdk/theme.css";
+import "@rollrook-ai/sdk/theme.css";
 import "./readings.css";
 import "./panel.css";
-import { SegmentDisplay, events, theme, ui, usage } from "@rollrook/sdk";
-import type { UsageAccount, UsageLimit, UsageSnapshot } from "@rollrook/sdk";
+import { SegmentDisplay, events, theme, ui, usage } from "@rollrook-ai/sdk";
+import type { UsageAccount, UsageLimit, UsageSnapshot } from "@rollrook-ai/sdk";
 import manifest from "../rollrook-plugin.json";
 import { Readings } from "./readings.js";
 import { TokenHp } from "./token-hp.js";
 
 if (import.meta.env.DEV) {
-    const { MockHost } = await import("@rollrook/sdk/mock");
+    const { MockHost } = await import("@rollrook-ai/sdk/mock");
     MockHost.install({ manifest });
 }
 

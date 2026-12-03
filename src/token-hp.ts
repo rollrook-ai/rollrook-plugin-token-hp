@@ -1,4 +1,4 @@
-import type { AgentHarness, UsageAccount, UsageLimit, UsageSeverity, UsageSnapshot } from "@rollrook/sdk";
+import type { AgentHarness, UsageAccount, UsageLimit, UsageSeverity, UsageSnapshot } from "@rollrook-ai/sdk";
 
 /** How a limit's gauge is filled: ink while plenty is left, caution when low, red when running out. */
 export type GaugeTone = "normal" | "low" | "critical";

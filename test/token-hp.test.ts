@@ -1,4 +1,4 @@
-import type { UsageAccount, UsageLimit } from "@rollrook/sdk";
+import type { UsageAccount, UsageLimit } from "@rollrook-ai/sdk";
 import { describe, expect, it } from "vitest";
 import { TokenHp } from "../src/token-hp.js";
 
