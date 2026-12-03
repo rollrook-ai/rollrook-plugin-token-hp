@@ -75,7 +75,7 @@ button.refresh:active {
 
 .empty {
     margin: 0;
-    color: var(--rr-secondary-text);
+    color: var(--rr-text);
     font-size: 13px;
 }
 
