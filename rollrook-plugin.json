@@ -1,0 +1,28 @@
+{
+  "id": "rollrook.token-hp",
+  "name": "Token HP",
+  "version": "1.0.0",
+  "description": "What is left of your code agents' plan limits, along the footbar and in the dock.",
+  "publisher": "rollrook",
+  "icon": "icon.svg",
+  "views": [
+    {
+      "id": "ticker",
+      "slot": "footbar",
+      "entry": "footbar.html",
+      "width": "fill",
+      "align": "leading"
+    },
+    {
+      "id": "panel",
+      "slot": "dock",
+      "entry": "panel.html",
+      "title": "Token HP"
+    }
+  ],
+  "permissions": [
+    "agents.read"
+  ],
+  "minRollRook": "0.7.0",
+  "repository": "https://github.com/rollrook-ai/rollrook-plugin-token-hp"
+}

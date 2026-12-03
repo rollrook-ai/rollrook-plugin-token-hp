@@ -1,0 +1,295 @@
+body {
+    padding: 0;
+    background: var(--rr-background);
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: default;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 24px;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+button.refresh {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--rr-secondary-text);
+    font: 500 9.5px/12px var(--rr-font);
+    font-variant-numeric: tabular-nums;
+    transition: color 120ms var(--rr-ease);
+}
+
+button.refresh:hover {
+    background: transparent;
+    color: var(--rr-text);
+}
+
+button.refresh:active {
+    background: transparent;
+    transform: none;
+}
+
+.refresh-icon {
+    display: grid;
+    place-items: center;
+    width: 12px;
+    height: 12px;
+}
+
+.refresh-icon svg {
+    width: 12px;
+    height: 12px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.refresh.is-spinning .refresh-icon {
+    animation: refresh-spin 1s linear infinite;
+}
+
+@keyframes refresh-spin {
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.empty {
+    margin: 0;
+    color: var(--rr-secondary-text);
+    font-size: 13px;
+}
+
+button.link {
+    display: inline;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--rr-text);
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+    text-underline-offset: 2px;
+}
+
+button.link:hover {
+    background: transparent;
+    text-decoration-color: currentColor;
+}
+
+.accounts {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.account-row {
+    display: flex;
+    align-items: stretch;
+}
+
+.column-separator {
+    flex: none;
+    width: 1px;
+    margin: 0 16px;
+    background: var(--rr-separator);
+}
+
+.row-separator {
+    height: 1px;
+    background: var(--rr-separator);
+}
+
+.account {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    transition: opacity 300ms ease-in-out;
+}
+
+.account.is-faded {
+    opacity: 0.55;
+}
+
+.account-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.account-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+}
+
+.account-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+}
+
+.account-agent {
+    overflow: hidden;
+    color: var(--rr-text);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 14px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.account-detail {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+    color: var(--rr-secondary-text);
+    font-size: 10px;
+    line-height: 13px;
+}
+
+.account-signed-in {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.default-icon {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 6px;
+    height: 6px;
+}
+
+.default-icon svg {
+    width: 6px;
+    height: 6px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3.2;
+    stroke-linejoin: round;
+}
+
+.status {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 3px;
+    margin-left: 4px;
+    color: var(--rr-secondary-text);
+    font-size: 9.5px;
+    font-weight: 500;
+    line-height: 12px;
+}
+
+.status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--rr-secondary-text);
+}
+
+.status.is-live .status-dot {
+    background: var(--hp-green);
+}
+
+.status.is-stale .status-dot {
+    background: var(--rr-caution);
+}
+
+.status.is-no-signal .status-dot {
+    background: var(--hp-red);
+}
+
+.limit {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 14px;
+}
+
+.limit::before {
+    position: absolute;
+    inset: -2px -6px;
+    border-radius: 5px;
+    background: color-mix(in srgb, var(--hp-red) 16%, transparent);
+    opacity: 0;
+    content: "";
+    transition: opacity 300ms ease-in-out;
+}
+
+.limit.is-critical::before {
+    opacity: 1;
+}
+
+.limit > * {
+    position: relative;
+}
+
+.limit .spent {
+    transition: opacity 300ms ease-in-out;
+}
+
+.limit.is-exhausted .spent {
+    opacity: 0.4;
+}
+
+.limit-title {
+    flex: none;
+    width: 34px;
+    overflow: hidden;
+    color: var(--rr-secondary-text);
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.limit .gauge {
+    flex: 1;
+}
+
+.limit-percent {
+    flex: none;
+    width: 32px;
+    color: var(--rr-secondary-text);
+    font-size: 10.5px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+.limit-countdown {
+    display: flex;
+    flex: none;
+    justify-content: flex-end;
+}

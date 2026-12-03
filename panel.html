@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Token HP</title>
+  </head>
+  <body>
+    <main class="panel">
+      <header class="panel-header">
+        <button id="refresh" class="refresh" type="button" title="Read the limits now">
+          <span id="refresh-icon" class="refresh-icon"></span>
+          <span id="refresh-text" class="refresh-text"></span>
+        </button>
+      </header>
+      <p id="empty" class="empty" hidden>No accounts yet; add them in <button id="open-settings" class="link" type="button">Settings, under Code Agents</button>.</p>
+      <div id="accounts" class="accounts"></div>
+    </main>
+    <script type="module" src="/src/panel.ts"></script>
+  </body>
+</html>

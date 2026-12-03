@@ -1,0 +1,89 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+}
+
+body {
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: default;
+}
+
+.ticker {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    outline: none;
+}
+
+.ticker:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--rr-focus);
+}
+
+.ticker-row,
+.measure > .ticker-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    white-space: nowrap;
+}
+
+.ticker > .ticker-row {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 14px;
+}
+
+.measure {
+    position: absolute;
+    top: 0;
+    left: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.measure > .ticker-row {
+    position: static;
+    width: max-content;
+}
+
+.who,
+.limit {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 5px;
+}
+
+.name {
+    color: var(--rr-text);
+    font-size: 10.5px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.name.is-shortened {
+    overflow: hidden;
+}
+
+.limit-title {
+    color: var(--rr-secondary-text);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.limit-percent {
+    color: var(--rr-secondary-text);
+    font-size: 10.5px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.info-tag {
+    line-height: 13px;
+}
